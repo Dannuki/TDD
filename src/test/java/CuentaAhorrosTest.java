@@ -99,4 +99,13 @@ public void cp11_retiroRechazadoNoCambiaSaldoNiCategoria() {
     assertEquals(3000.0, cuenta.getSaldo());
     assertEquals("VIP", cuenta.getCategoria());
 }
+
+@Test
+public void cp12_ordenValidacionPriorizaMonto() {
+    CuentaAhorros cuenta = new CuentaAhorros(100.0, LocalDate.of(2026, 1, 15));
+    Exception ex = assertThrows(IllegalArgumentException.class, () -> {
+        cuenta.retirar(-10.0, LocalDate.of(2026, 2, 10));
+    });
+    assertEquals("El monto a retirar debe ser mayor a 0", ex.getMessage());
+}
 }
