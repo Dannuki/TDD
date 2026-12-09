@@ -9,6 +9,15 @@ public class CuentaAhorros {
         this.fechaApertura = LocalDate.now();
     }
 
+    public CuentaAhorros(double montoInicial, LocalDate fechaApertura) {
+    this.saldo = montoInicial;
+    this.fechaApertura = fechaApertura;
+    }
+    
+    public void retirar(double monto, LocalDate fechaRetiro) {
+    this.saldo -= monto;
+    }
+
     public double getSaldo() {
         return saldo;
     }
