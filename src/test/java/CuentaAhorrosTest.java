@@ -80,4 +80,13 @@ public void cp9_retiroDeCero() {
     });
     assertEquals("El monto a retirar debe ser mayor a 0", ex.getMessage());
 }
+
+@Test
+public void cp10_retiroConMontoNegativo() {
+    CuentaAhorros cuenta = new CuentaAhorros(500.0, LocalDate.of(2026, 1, 15));
+    Exception ex = assertThrows(IllegalArgumentException.class, () -> {
+        cuenta.retirar(-50.0, LocalDate.of(2026, 6, 20));
+    });
+    assertEquals("El monto a retirar debe ser mayor a 0", ex.getMessage());
+}
 }
