@@ -55,4 +55,5 @@ public void cp6_retiroDeTodoElSaldo() {
     });
     assertEquals("El saldo después del retiro no puede ser menor a 20", ex.getMessage());
 }
+
 }
