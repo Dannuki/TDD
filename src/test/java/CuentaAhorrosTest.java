@@ -56,4 +56,12 @@ public void cp6_retiroDeTodoElSaldo() {
     assertEquals("El saldo después del retiro no puede ser menor a 20", ex.getMessage());
 }
 
+@Test
+public void cp7_cuentaVipQueQuedaEn2500() {
+    CuentaAhorros cuenta = new CuentaAhorros(3000.0, LocalDate.of(2026, 1, 15));
+    cuenta.retirar(500.0, LocalDate.of(2026, 6, 20));
+    assertEquals(2500.0, cuenta.getSaldo());
+    assertEquals("VIP", cuenta.getCategoria());
+}
+
 }
