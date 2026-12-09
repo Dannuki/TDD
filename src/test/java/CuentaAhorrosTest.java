@@ -37,4 +37,13 @@ public void cp4_retiroDejaExactamente20() {
     assertEquals(20.0, cuenta.getSaldo());
     assertEquals("Normal", cuenta.getCategoria());
 }
+
+@Test
+public void cp5_retiroDejaMenosDe20() {
+    CuentaAhorros cuenta = new CuentaAhorros(100.0, LocalDate.of(2026, 1, 15));
+    Exception ex = assertThrows(IllegalArgumentException.class, () -> {
+        cuenta.retirar(81.0, LocalDate.of(2026, 6, 20));
+    });
+    assertEquals("El saldo después del retiro no puede ser menor a 20", ex.getMessage());
+}
 }
