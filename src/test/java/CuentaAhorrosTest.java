@@ -29,4 +29,12 @@ public void cp3_antiguedadMenorA5Meses() {
     });
     assertEquals("La cuenta debe tener al menos 5 meses de antigüedad para retirar", ex.getMessage());
 }
+
+@Test
+public void cp4_retiroDejaExactamente20() {
+    CuentaAhorros cuenta = new CuentaAhorros(100.0, LocalDate.of(2026, 1, 15));
+    cuenta.retirar(80.0, LocalDate.of(2026, 6, 20));
+    assertEquals(20.0, cuenta.getSaldo());
+    assertEquals("Normal", cuenta.getCategoria());
+}
 }
