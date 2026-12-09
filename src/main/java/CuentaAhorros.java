@@ -34,6 +34,6 @@ public class CuentaAhorros {
     }
 
     public String getCategoria() {
-        return "Normal";
-    }
+    return this.saldo >= 2500.0 ? "VIP" : "Normal";
+}
 }
