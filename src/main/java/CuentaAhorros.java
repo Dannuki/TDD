@@ -5,6 +5,7 @@ public class CuentaAhorros {
     private LocalDate fechaApertura;
     private static final int MESES_ANTIGUEDAD_MINIMA = 5;
     private static final double SALDO_MINIMO_PERMITIDO = 20.0;
+    private static final double SALDO_MINIMO_VIP = 2500.0;
 
     public CuentaAhorros(double montoInicial) {
         this.saldo = montoInicial;
@@ -32,8 +33,8 @@ public class CuentaAhorros {
     public double getSaldo() {
         return saldo;
     }
-
+    
     public String getCategoria() {
-    return this.saldo >= 2500.0 ? "VIP" : "Normal";
-}
+        return this.saldo >= SALDO_MINIMO_VIP ? "VIP" : "Normal";
+    }
 }
