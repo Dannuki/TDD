@@ -46,4 +46,13 @@ public void cp5_retiroDejaMenosDe20() {
     });
     assertEquals("El saldo después del retiro no puede ser menor a 20", ex.getMessage());
 }
+
+@Test
+public void cp6_retiroDeTodoElSaldo() {
+    CuentaAhorros cuenta = new CuentaAhorros(100.0, LocalDate.of(2026, 1, 15));
+    Exception ex = assertThrows(IllegalArgumentException.class, () -> {
+        cuenta.retirar(100.0, LocalDate.of(2026, 6, 20));
+    });
+    assertEquals("El saldo después del retiro no puede ser menor a 20", ex.getMessage());
+}
 }
