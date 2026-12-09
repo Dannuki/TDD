@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="CuentaAhorrosTest" time="0.083" tests="1" errors="0" skipped="0" failures="0">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="CuentaAhorrosTest" time="0.073" tests="1" errors="0" skipped="0" failures="0">
   <properties>
     <property name="java.specification.version" value="21"/>
     <property name="sun.cpu.isalist" value="amd64"/>
@@ -15,9 +15,9 @@
     <property name="user.country" value="EC"/>
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-21.0.12\bin"/>
-    <property name="sun.java.command" value="C:\Users\P5E004-P\AppData\Local\Temp\surefire5280840542846978434\surefirebooter-20261209102434794_3.jar C:\Users\P5E004-P\AppData\Local\Temp\surefire5280840542846978434 2026-12-09T10-24-34_609-jvmRun1 surefire-20261209102434794_1tmp surefire_0-20261209102434794_2tmp"/>
+    <property name="sun.java.command" value="C:\Users\P5E004-P\AppData\Local\Temp\surefire14393347633409750973\surefirebooter-20261209104612772_3.jar C:\Users\P5E004-P\AppData\Local\Temp\surefire14393347633409750973 2026-12-09T10-46-12_556-jvmRun1 surefire-20261209104612772_1tmp surefire_0-20261209104612772_2tmp"/>
     <property name="jdk.debug" value="release"/>
-    <property name="test" value="CuentaAhorrosTest#cp4_retiroDejaExactamente20"/>
+    <property name="test" value="CuentaAhorrosTest#cp11_retiroRechazadoNoCambiaSaldoNiCategoria"/>
     <property name="surefire.test.class.path" value="C:\Users\P5E004-P\Downloads\RetroArch\TDD\target\test-classes;C:\Users\P5E004-P\Downloads\RetroArch\TDD\target\classes;C:\Users\P5E004-P\.m2\repository\org\junit\jupiter\junit-jupiter\5.10.2\junit-jupiter-5.10.2.jar;C:\Users\P5E004-P\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.2\junit-jupiter-api-5.10.2.jar;C:\Users\P5E004-P\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\P5E004-P\.m2\repository\org\junit\platform\junit-platform-commons\1.10.2\junit-platform-commons-1.10.2.jar;C:\Users\P5E004-P\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\P5E004-P\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.2\junit-jupiter-params-5.10.2.jar;C:\Users\P5E004-P\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.2\junit-jupiter-engine-5.10.2.jar;C:\Users\P5E004-P\.m2\repository\org\junit\platform\junit-platform-engine\1.10.2\junit-platform-engine-1.10.2.jar;"/>
     <property name="sun.cpu.endian" value="little"/>
     <property name="user.home" value="C:\Users\P5E004-P"/>
@@ -31,7 +31,7 @@
     <property name="line.separator" value="&#10;"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
-    <property name="surefire.real.class.path" value="C:\Users\P5E004-P\AppData\Local\Temp\surefire5280840542846978434\surefirebooter-20261209102434794_3.jar"/>
+    <property name="surefire.real.class.path" value="C:\Users\P5E004-P\AppData\Local\Temp\surefire14393347633409750973\surefirebooter-20261209104612772_3.jar"/>
     <property name="user.script" value=""/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="21.0.12+7-LTS-205"/>
@@ -60,5 +60,5 @@
     <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
     <property name="java.class.version" value="65.0"/>
   </properties>
-  <testcase name="cp4_retiroDejaExactamente20" classname="CuentaAhorrosTest" time="0.036"/>
+  <testcase name="cp11_retiroRechazadoNoCambiaSaldoNiCategoria" classname="CuentaAhorrosTest" time="0.038"/>
 </testsuite>
