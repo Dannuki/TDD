@@ -64,4 +64,11 @@ public void cp7_cuentaVipQueQuedaEn2500() {
     assertEquals("VIP", cuenta.getCategoria());
 }
 
+@Test
+public void cp8_cuentaVipQueBajaDe2500() {
+    CuentaAhorros cuenta = new CuentaAhorros(3000.0, LocalDate.of(2026, 1, 15));
+    cuenta.retirar(501.0, LocalDate.of(2026, 6, 20));
+    assertEquals(2499.0, cuenta.getSaldo());
+    assertEquals("Normal", cuenta.getCategoria());
+}
 }
