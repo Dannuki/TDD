@@ -71,4 +71,13 @@ public void cp8_cuentaVipQueBajaDe2500() {
     assertEquals(2499.0, cuenta.getSaldo());
     assertEquals("Normal", cuenta.getCategoria());
 }
+
+@Test
+public void cp9_retiroDeCero() {
+    CuentaAhorros cuenta = new CuentaAhorros(500.0, LocalDate.of(2026, 1, 15));
+    Exception ex = assertThrows(IllegalArgumentException.class, () -> {
+        cuenta.retirar(0.0, LocalDate.of(2026, 6, 20));
+    });
+    assertEquals("El monto a retirar debe ser mayor a 0", ex.getMessage());
+}
 }
