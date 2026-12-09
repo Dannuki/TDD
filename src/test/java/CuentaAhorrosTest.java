@@ -1,6 +1,8 @@
-import org.junit.jupiter.api.Test;
 import java.time.LocalDate;
-import static org.junit.jupiter.api.Assertions.*;
+
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertThrows;
+import org.junit.jupiter.api.Test;
 
 public class CuentaAhorrosTest {
    @Test
@@ -19,4 +21,12 @@ public void cp2_antiguedadExactamente5Meses() {
     assertEquals("Normal", cuenta.getCategoria());
 }
 
+@Test
+public void cp3_antiguedadMenorA5Meses() {
+    CuentaAhorros cuenta = new CuentaAhorros(500.0, LocalDate.of(2026, 1, 15));
+    Exception ex = assertThrows(IllegalArgumentException.class, () -> {
+        cuenta.retirar(100.0, LocalDate.of(2026, 6, 14));
+    });
+    assertEquals("La cuenta debe tener al menos 5 meses de antigüedad para retirar", ex.getMessage());
+}
 }
