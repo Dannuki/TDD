@@ -18,6 +18,9 @@ public class CuentaAhorros {
     }
 
     public void retirar(double monto, LocalDate fechaRetiro) {
+        if (monto <= 0) {
+        throw new IllegalArgumentException("El monto a retirar debe ser mayor a 0");
+}
         LocalDate fechaMinimaRetiro = this.fechaApertura.plusMonths(MESES_ANTIGUEDAD_MINIMA);
         if (fechaRetiro.isBefore(fechaMinimaRetiro)) {
             throw new IllegalArgumentException("La cuenta debe tener al menos 5 meses de antigüedad para retirar");
@@ -26,7 +29,7 @@ public class CuentaAhorros {
         if ((this.saldo - monto) < SALDO_MINIMO_PERMITIDO) {
             throw new IllegalArgumentException("El saldo después del retiro no puede ser menor a 20");
         }
-
+        
         this.saldo -= monto;
     }
 
