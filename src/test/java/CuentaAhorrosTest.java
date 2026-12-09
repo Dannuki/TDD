@@ -108,4 +108,5 @@ public void cp12_ordenValidacionPriorizaMonto() {
     });
     assertEquals("El monto a retirar debe ser mayor a 0", ex.getMessage());
 }
+
 }
